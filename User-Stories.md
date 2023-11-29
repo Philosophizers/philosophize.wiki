@@ -10,6 +10,7 @@
 
 * I should be able to enter my full name, email, and password.
 * The website should log me in upon successful signup.
+
 * If I enter invalid data,
        * The website should inform me and repopulate the form with validation errors.
        * So that I can try again without needing to refill forms I entered valid data into.
