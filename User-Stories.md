@@ -8,11 +8,11 @@ Sign Up
 * As an un-registered user, I want to sign up for an account
 * On the signup page,
 
-** I should be able to enter my full name, email, and password.
-** The website should log me in upon successful signup.
-** If I enter invalid data,
-*** The website should inform me and repopulate the form with validation errors.
-*** So that I can try again without needing to refill forms I entered valid data into.
+ * I should be able to enter my full name, email, and password.
+ * The website should log me in upon successful signup.
+  * If I enter invalid data,
+  * The website should inform me and repopulate the form with validation errors.
+  * So that I can try again without needing to refill forms I entered valid data into.
 
 * As an authenticated User, I should not be able to access the signup page. I should be redirected to the home page if I try to access.
 
