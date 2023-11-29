@@ -46,4 +46,5 @@
 
 * Add "thread" feature so users can comment under other peoples comments. They can take the original topic into tangents and sub tangents
 * Public profile. Display a user's comment and post history. Add friends. User's can show off their favorite philosophical works or if they have published any themselves.
+* Upvote and Downvote Topic Proposals. Eventually Topic Proposals will no longer be a matter of pending approval, users will get to vote on proposals and whatever has the highest amount of votes will be the next days topic of the day.
 * Rapid Debate: A game-ified one hour debate session with a finite amount of users. Users will assemble into teams (pro vs con) and reputable users will be appointed as judges. Judge will have ability to pose questions, allot speaking time, and mute participants. At the end judges vote on winning side. Users can display their win records on their profile.
