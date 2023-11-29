@@ -39,3 +39,11 @@
 * All users can navigate to the resource page of a discussion
 * The resource page is a table simply consisting of what the poster decided to name the resource, the medium of the resource (Video, Article, Book, or Podcast), and the link to the resource
 * Comments will have resources too but these will be embedded links in the text that will take you directly to the source
+
+
+
+### FUTURE PLANS
+
+* Add "thread" feature so users can comment under other peoples comments. They can take the original topic into tangents and sub tangents
+* Public profile. Display a user's comment and post history. Add friends. User's can show off their favorite philosophical works or if they have published any themselves.
+* Rapid Debate: A game-ified one hour debate session with a finite amount of users. Users will assemble into teams and reputable users will be appointed as judges. Judge will have ability to pose questions and mute participants. At the end judges vote on winning side. Users can display their win records on their profile.
