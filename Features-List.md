@@ -46,4 +46,4 @@
 
 * Add "thread" feature so users can comment under other peoples comments. They can take the original topic into tangents and sub tangents
 * Public profile. Display a user's comment and post history. Add friends. User's can show off their favorite philosophical works or if they have published any themselves.
-* Rapid Debate: A game-ified one hour debate session with a finite amount of users. Users will assemble into teams and reputable users will be appointed as judges. Judge will have ability to pose questions and mute participants. At the end judges vote on winning side. Users can display their win records on their profile.
+* Rapid Debate: A game-ified one hour debate session with a finite amount of users. Users will assemble into teams (pro vs con) and reputable users will be appointed as judges. Judge will have ability to pose questions, allot speaking time, and mute participants. At the end judges vote on winning side. Users can display their win records on their profile.
