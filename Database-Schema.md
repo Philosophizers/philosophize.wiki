@@ -1,1 +1,1 @@
-![Screenshot 2023-11-29 at 12 22 34 PM](https://github.com/yoslatif/philosophize/assets/131018008/1ed16f98-a112-4a40-a2c3-75dc21662553)
+![Screenshot 2023-11-29 at 12 24 33 PM](https://github.com/yoslatif/philosophize/assets/131018008/af21b7f4-8e57-492d-b27e-0fc9fbdeef7c)
