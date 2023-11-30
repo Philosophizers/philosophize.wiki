@@ -80,58 +80,58 @@
 
 * As a logged-in user, I want to comment on the topic of the day.
 > * When I'm viewing the topic of the day:
-* > > I can click on the "Comment" button.
-* > > I can write and submit my thoughts on the discussion form.
-* > > So that I can participate in the debate.
+> > * I can click on the "Comment" button.
+> > * I can write and submit my thoughts on the discussion form.
+> > * So that I can participate in the debate.
 
 ### Viewing Comments
 
 * As any user, I want to view all comments made on the topic of the day.
-* > When I'm on the topic's page:
-* > > I can scroll through all the comments that have been posted.
-* > > So that I can read different perspectives on the topic.
+> * When I'm on the topic's page:
+> > * I can scroll through all the comments that have been posted.
+> > * So that I can read different perspectives on the topic.
 
 ### Update Comments
 
 * As a logged-in user, I want to edit my comments on any topic.
-* > When I'm on the "Personal Archives" page:
-* > > I can click "Edit" next to any of my comments.
-* > > I can modify the content and resubmit it.
-* > > So that I can correct or update my contribution to the discussion.
+> * When I'm on the "Personal Archives" page:
+> > * I can click "Edit" next to any of my comments.
+> > * I can modify the content and resubmit it.
+> > * So that I can correct or update my contribution to the discussion.
 
 ### Delete Comments
 
 * As a logged-in user, I want to delete any of my comments.
-* > When I'm on the "Personal Archives" page:
-* > > I can click "Delete" next to the comment I wish to remove.
-* > > So that I can manage my contributions and remove any I no longer want to be public.
+> * When I'm on the "Personal Archives" page:
+> > * I can click "Delete" next to the comment I wish to remove.
+> > * So that I can manage my contributions and remove any I no longer want to be public.
 
 ## Personal Archives
 
 ### Create Personal Archives
 
 * As a logged-in user, I want to save interesting topics and discussions to my personal archives.
-* > While viewing a topic or discussion:
-* > > I can click on an "Add to Archive" button.
-* > > So that I can easily revisit these discussions later.
+> * While viewing a topic or discussion:
+> > * I can click on an "Add to Archive" button.
+> > * So that I can easily revisit these discussions later.
 
 ### Viewing Personal Archives
 
 * As a logged-in user, I want to review my saved topics and discussions.
-* > When I'm on the "Personal Archives" page:
-I can see a list of all the topics and discussions I have archived as well as all of my comments and proposals.
-* > > So that I can browse through topics I found interesting in the past or remind myself of what I have contributed.
+> * When I'm on the "Personal Archives" page:
+> > * I can see a list of all the topics and discussions I have archived as well as all of my comments and proposals.
+> > * So that I can browse through topics I found interesting in the past or remind myself of what I have contributed.
 
 ### Update Personal Archives
 
 * As a logged-in user, I want to organize my personal archives.
-* > When I'm on the "Personal Archives" page:
-* > > I can rearrange or categorize my saved topics and discussions.
-* > > So that I can customize the way I revisit these items.
+> * When I'm on the "Personal Archives" page:
+> > * I can rearrange or categorize my saved topics and discussions.
+> > *  So that I can customize the way I revisit these items.
 
 ### Delete from Personal Archives
 
 * As a logged-in user, I want to remove items from my personal archives.
-* > When I'm on the "Personal Archives" page:
-* > > I can click "Remove" or "Delete" on any item I no longer wish to keep.
-* > > So that I can manage my personal collection of topics and discussions.
+> * When I'm on the "Personal Archives" page:
+> > * I can click "Remove" or "Delete" on any item I no longer wish to keep.
+> > * So that I can manage my personal collection of topics and discussions.
