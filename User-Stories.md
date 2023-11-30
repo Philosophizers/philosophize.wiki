@@ -70,7 +70,7 @@
 ### Delete Topic Proposals
 
 * As a logged-in user, I want to be able to withdraw my topic proposals.
-> * When I'm on the "My Proposals" page:
+> * When I'm on the "Personal Archives" page:
 > > * I can click "Delete" next to any of my topic proposals.
 > > * So that I can remove proposals I no longer wish to be considered or delete a topic which has already been approved and shared.
 
